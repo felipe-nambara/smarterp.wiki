@@ -121,7 +121,7 @@ Ao receber uma requisição otc:
 							  					{
 							  					  "minifactu_id": <minifactu_id>,
 							  					  "type": "error",
-							  					  "return_code": 6,
+							  					  "return_code": 7,
 							  					  "message": "Order to cash transactions from <header.origin_system> must have front_product_id and front_plan_id simultaneously or only front_addon_id filled at invoice_items" ,
 							  					  "order_to_cash" : null
 							  					}
@@ -180,7 +180,7 @@ Ao receber uma requisição otc:
 							  					{
 							  					  "minifactu_id": <minifactu_id>,
 							  					  "type": "error",
-							  					  "return_code": 7,
+							  					  "return_code": 8,
 							  					  "message": "Order to cash transactions from <header.origin_system> must have front_product_id or front_plan_id filled at invoice_items" ,
 							  					  "order_to_cash" : null
 							  					}
@@ -216,7 +216,7 @@ Ao receber uma requisição otc:
 							  					{
 							  					  "minifactu_id": <minifactu_id>,
 							  					  "type": "error",
-							  					  "return_code": 8,
+							  					  "return_code": 9,
 							  					  "message": "Order to cash transactions from <header.origin_system> must have front_product_id filled at invoice_items" ,
 							  					  "order_to_cash" : null
 							  					}
