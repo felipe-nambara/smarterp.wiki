@@ -20,7 +20,7 @@ Ao receber uma requisição otc:
 				  					  "minifactu_id": <minifactu_id>,
 				  					  "type": "error",
 				  					  "return_code": 6,
-				  					  "message": "The order to cash transaction was already added to oic_db and is waiting to be process ! " 
+				  					  "message": "The order to cash transaction was already added to oic_db and is waiting to be process ! ", 
 				  					  "order_to_cash" : {
 				  					  						"id" : order_to_cash.id,
 				  					  						"created_at" : order_to_cash.created_at,
