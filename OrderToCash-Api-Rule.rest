@@ -9,7 +9,7 @@ Ao receber uma requisição otc:
 			Se encontrar:
 
 				Se order_to_cash.erp_receivable_status_transaction for diferente de ('error_at_trying_to_process','error_trying_to_create_at_erp') 
-				ou order_to_cash.erp_invoice_status_transaction for diferente de ('error_trying_to_create_at_erp')
+				ou order_to_cash.erp_invoice_status_transaction for diferente de ('error_trying_to_create_at_erp') ou order_to_cash.erp_invoice_customer_status_transaction for diferente de ('error_trying_to_create_at_erp')
 
 					Retornar para o objeto da iteração:
 			  					[...
